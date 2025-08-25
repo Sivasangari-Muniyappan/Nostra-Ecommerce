@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopify - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <nav>
+    <h1>Shopify</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="categories.html">Categories</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="contact-about.html">Contact & About</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+  <img src="./banner.jpg" alt="Hero Banner">
+</section>
+
+  <section>
+    <h2>Featured Categories</h2>
+    <div class="products">
+      <div class="product"><img src="./dress.jpg" alt=""><h3>Clothes</h3></div>
+      <div class="product"><img src="./electronics.jpg" alt=""><h3>Electronics</h3></div>
+      <div class="product"><img src="./gadgets.jpg" alt=""><h3>Gadgets</h3></div>
+      <div class="product"><img src="./household.jpg" alt=""><h3>Household</h3></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Trending Products</h2>
+    <div class="products">
+      <div class="product"><img src="./shoe.jpg"><h3>Running Shoes</h3><p>$60</p><button onclick="addToCart('Running Shoes',60)">Add to Cart</button></div>
+      <div class="product"><img src="./buds.jpg"><h3>Wireless Earbuds</h3><p>$80</p><button onclick="addToCart('Wireless Earbuds',80)">Add to Cart</button></div>
+      <div class="product"><img src="./mobile.jpg"><h3>Smartphone</h3><p>$300</p><button onclick="addToCart('Smartphone',300)">Add to Cart</button></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Shopify. All rights reserved.</p>
+  </footer>
+</body>
+</html>
